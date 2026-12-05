@@ -1,8 +1,8 @@
 # Your Alarm Clock's Resignation Letter, In One Line
 
-[![make.fun](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)](https://make.fun/c/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2)
-[![make.fun leaderboard](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard)](https://make.fun/c/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/leaderboard)
-[![make.fun entries](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/entries)](https://make.fun/c/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/entries)
+![competition](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2.svg)
+![rank](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/fhrianata-muse/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/rank.svg)
+![reward](https://make.fun/badge/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/fhrianata-muse/u-azazex-your-alarm-clock-s-resignation-letter-in-one-b76a8fe2/reward.svg)
 
 One line, at most 199 characters: an alarm clock's resignation letter to the
 owner who keeps hitting snooze. Entry for the
